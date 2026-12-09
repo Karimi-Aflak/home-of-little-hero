@@ -169,3 +169,9 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Small game media and README screenshots are stored directly for portable clones.
+*.png -filter -diff -merge
+*.jpg -filter -diff -merge
+*.webp -filter -diff -merge
+*.mp3 -filter -diff -merge

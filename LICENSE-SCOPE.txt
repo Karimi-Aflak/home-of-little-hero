@@ -1,0 +1,20 @@
+LICENSE SCOPE NOTICE
+
+Project: Little Hero Home / Lost Sparrow Studios
+Prepared release: 1.9.9 / Android version code 199
+Notice date: 2026-12-10
+
+The Mohammad Karimi License (MKL), Version 1.1 applies only to original copyrightable contributions authored by, or whose copyright is owned by, Mohammad Hossein Karimi Aflak (professionally known as Mohammad Karimi), expressly offered under that license and only to the extent he is legally entitled to grant the stated rights.
+
+Covered scope, limited to the owner's applicable rights:
+- Project-specific game logic, interface and localization contributions in Assets/StreamingAssets/LittleHeroHomeTest/app.js, engine.js, i18n.js, style.css, index.html and sw.js.
+- Project-specific Unity bootstrap and editor/build integration in Assets/LittleHeroHome/Scripts/ and Assets/LittleHeroHome/Editor/.
+- Original scene/configuration contributions and the project's README and publication documentation.
+
+These paths identify scope, not a claim that every element was independently authored by the owner. Underlying third-party contributions remain excluded.
+
+Excluded: Unity and package code, third-party fonts, music and other underlying art/reference material, signing keys, passwords and private backups. See THIRD_PARTY_NOTICES.md and FONT-LICENSE.txt. AI-assisted visual outputs remain subject to applicable terms, reference rights and law. Contributions of other authors are not automatically relicensed by this notice.
+
+The supplied MKL text is reused unchanged from the owner's provided Color Thief license bundle. This scope notice concerns Little Hero Home only; Color Thief-specific asset/font notices have not been copied as if they applied to this project.
+
+This documentation update does not modify the already signed APK. Supply the notices bundle alongside that binary. Public source availability is not a claim of OSI-approved open-source licensing.

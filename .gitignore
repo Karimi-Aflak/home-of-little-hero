@@ -112,3 +112,13 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local Android signing files
+/keystores/
+*.keystore
+*.jks
+
+# Generated release files
+/Builds/
+*.apk
+*.aab

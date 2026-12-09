@@ -1,0 +1,352 @@
+Mohammad Karimi License (MKL)
+Version 1.1 — December 2026
+
+Copyright © 2026 Mohammad Hossein Karimi Aflak
+(professionally known as Mohammad Karimi).
+
+Licensing contact: m.h.karimiaflak@gmail.com
+
+All rights reserved except as expressly granted under this License.
+
+1. DEFINITIONS
+
+“Licensor” means Mohammad Hossein Karimi Aflak, professionally known as
+Mohammad Karimi.
+
+“Licensed Material” means only those original copyrightable contributions
+that are authored by, or whose copyright is owned by, the Licensor and
+are expressly made available under this License, and only to the extent
+that the Licensor is legally entitled to grant the rights stated here.
+This may include software, source code, documentation, original artwork,
+designs, and other original project contributions. Licensed Material
+excludes Third-Party Material as defined below. In a file or project
+containing contributions from multiple rights holders, this License
+covers only the Licensor's own rights and contributions; it does not
+cover other contributors' material merely because they are combined.
+
+“Third-Party Material” means code, libraries, dependencies, fonts,
+artwork, music, sound, text, designs, and other material whose relevant
+rights belong to persons or organizations other than the Licensor.
+
+“Derivative Project” means a project that copies or adapts protected
+expression from the Licensed Material as a basis for its product, such
+as a modified, extended, ported, or rebranded version of the original
+project, and that does not satisfy every condition of the Independent
+Project exception in Section 3.2. Changing names, branding, appearance,
+platform, programming language, or adding features does not by itself
+make such a project independent. Similar ideas or functionality alone,
+without reuse of protected Licensed Material, do not make a project a
+Derivative Project; Section 3.3 continues to apply.
+
+“Independent Project” means a product whose core implementation and
+original user-facing content are developed independently of the Licensed
+Material, except for the limited reuse specifically permitted by Section
+3.2. A product qualifies for that exception only if every condition in
+Section 3.2 is met; calling a product independent is not sufficient.
+
+“Commercial Use” means use primarily intended for or directed toward
+commercial advantage or monetary compensation, whether direct or indirect.
+
+2. GRANT OF LICENSE
+
+Subject to compliance with these terms, the Licensor grants you a
+worldwide, royalty-free, non-exclusive, non-transferable copyright
+license to:
+
+- Access, download, study, and evaluate the Licensed Material.
+- Use the Licensed Material for personal and non-commercial purposes.
+- Modify and adapt the Licensed Material for non-commercial purposes.
+- Create non-commercial derivative projects.
+- Reproduce and distribute the Licensed Material and non-commercial
+  derivative projects subject to Sections 4 and 5.
+
+All rights not expressly granted remain reserved by the Licensor.
+
+3. COMMERCIAL USE AND INDEPENDENT DEVELOPMENT
+
+3.1. Commercial Use Requiring Permission
+
+Prior express written permission from the Licensor is required for any
+Commercial Use of the original Licensed Material or a Derivative
+Project, except as expressly permitted under Section 3.2.
+
+Activities requiring permission include, but are not limited to:
+
+- Selling or commercially licensing the original project.
+- Selling or monetizing modified, extended, adapted, or rebranded
+  versions of the original project.
+- Offering the original project or a Derivative Project as a paid service.
+- Incorporating the original project or a Derivative Project into a
+  commercial product.
+- Generating revenue through advertisements, subscriptions, paid access,
+  in-app purchases, or other commercial arrangements involving the
+  original project or a Derivative Project.
+
+Changes to the project's name, branding, appearance, programming
+language, features, or platform do not by themselves remove these
+requirements.
+
+3.2. Independent Project Exception
+
+Limited, separable portions of the Licensed Material may be incorporated
+into an Independent Project, including for Commercial Use, without prior
+written permission, provided that all of the following conditions are met:
+
+- The reused portions can be specifically identified as discrete code
+  excerpts, helper functions, components, or individual creative elements,
+  rather than the original project or its core implementation or creative
+  content repackaged as a component.
+- The product has its own independently developed core implementation
+  and original user-facing content. Its principal functionality and
+  commercial value come from that independent development rather than
+  from the reused Licensed Material.
+- The reused portions are limited in both quantity and importance,
+  assessed in relation to the original Licensed Material and their role
+  in the receiving product. A small file count or percentage alone does
+  not qualify a project if the reused material supplies its core product
+  or principal commercial value.
+- The product does not reproduce or adapt the original project as a
+  whole, or substantially reproduce its protected core implementation or
+  original creative content, such as its original narrative, artwork,
+  or authored game content, even if other features are added.
+- The reused Licensed Material is not independently resold, commercially
+  sublicensed, or offered as a standalone substitute for the original
+  material, including as a repackaged template, asset pack, or library.
+- All applicable attribution and notice requirements under Section 4
+  are satisfied.
+
+For illustration, reusing an isolated general-purpose text-formatting
+helper or animation routine in an otherwise independently developed
+product can qualify if all of the conditions above are met. Selling a
+port, reskin, rebranding, or expanded version of the original game does
+not qualify merely because new levels, graphics, features, or code have
+been added. These examples illustrate the conditions and do not replace
+them.
+
+This exception does not authorize Commercial Use of the original project
+or a Derivative Project as a whole. It does not impose restrictions on
+ideas, methods, or independently created implementations protected by
+Section 3.3.
+
+When the applicability of this exception is uncertain, clarification
+from the Licensor is encouraged before commercial distribution. The
+exception applies by its terms when all its conditions are met; a
+separate permission is not required merely because clarification was
+not requested.
+
+3.3. Ideas and Independent Creation
+
+Nothing in this License restricts the lawful use of general ideas,
+concepts, techniques, principles, methods, or independently created
+implementations that do not infringe the Licensor's intellectual
+property rights.
+
+Acknowledgment of inspiration is appreciated but is not mandatory where
+no protected Licensed Material has been used.
+
+4. ATTRIBUTION AND COPYRIGHT NOTICES
+
+All authorized distributions containing the Licensed Material or
+portions thereof must:
+
+- Preserve applicable original copyright notices.
+- Include a copy of this License with the incorporated Licensed Material
+  or accompanying legal documentation.
+- Provide reasonable and accessible attribution to Mohammad Karimi.
+- Identify significant modifications, where applicable.
+- Include a reference or link to the original project where reasonably
+  practicable.
+
+An acceptable attribution example is:
+
+“Includes original software or creative contributions by Mohammad Karimi,
+licensed under the Mohammad Karimi License (MKL), Version 1.1.”
+
+Attribution may appear in an About section, Credits screen,
+Acknowledgments section, documentation, third-party notices, or another
+reasonably accessible location.
+
+Prominent advertising or startup-screen attribution is not required.
+
+Attribution must not imply sponsorship, endorsement, partnership, or
+approval by the Licensor.
+
+5. REDISTRIBUTION
+
+Non-commercial redistribution of the original Licensed Material and
+non-commercial derivative projects is permitted under the following
+conditions:
+
+- The applicable copyright notices and this License are preserved.
+- Recipients remain subject to these terms for the original Licensed
+  Material.
+- Modified versions are identified as such.
+- No additional rights over the original Licensed Material are granted
+  without the Licensor's written permission.
+
+Independent Projects permitted under Section 3.2 may be distributed under
+separate terms governing their independently developed portions. The
+incorporated Licensed Material remains subject to this License.
+
+Nothing in this License requires the disclosure of independently
+developed proprietary source code.
+
+6. COMMERCIAL LICENSING REQUESTS
+
+Requests for commercial permission must be submitted to the Licensor
+at the following email address:
+
+    m.h.karimiaflak@gmail.com
+
+A request should identify the applicant, the relevant project, the
+intended use, proposed modifications, distribution arrangements, and
+anticipated commercial activities.
+
+Commercial permission is granted only through explicit written
+authorization from the Licensor and may be subject to separately
+negotiated terms, fees, royalties, attribution requirements, or other
+conditions.
+
+Submission of a request, silence, or absence of a response does not
+constitute permission.
+
+7. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+Ownership of the original Licensed Material remains with its respective
+rights holders.
+
+This License does not transfer copyright, trademark ownership, or other
+intellectual property ownership.
+
+You retain ownership of your independently created contributions,
+subject to the Licensor's existing rights in the original Licensed
+Material.
+
+No express patent or trademark license is granted under these terms.
+
+You may not falsely claim authorship or exclusive ownership of the
+original Licensed Material.
+
+8. THIRD-PARTY MATERIALS AND SCOPE OF THESE TERMS
+
+This License applies only to the Licensed Material defined in Section 1.
+It is not a blanket license for every file or asset included in a game,
+repository, download, or other project distribution.
+
+Third-Party Material is excluded from this License and remains governed
+by its own licenses, permissions, and applicable law. Its inclusion in
+the project, modification by the Licensor, or absence of a separate
+notice does not transfer its ownership to the Licensor or place the
+underlying third-party material under this License.
+
+Where the Licensor makes original copyrightable modifications or
+additions to Third-Party Material, this License applies only to those
+contributions, only where the relevant third-party terms permit it, and
+without changing the rights or obligations governing the underlying
+Third-Party Material.
+
+In particular:
+
+- This License grants no rights over Third-Party Material that the
+  Licensor is not authorized to grant, and claims no authorship or
+  ownership of that material.
+- The commercial-use restrictions, attribution obligations to Mohammad
+  Karimi, and other conditions in this License govern only the Licensed
+  Material. They do not independently restrict uses of Third-Party
+  Material permitted by that material's own license or by applicable law.
+- Permission from the Licensor does not replace permission from other
+  rights holders. Conversely, permission to use a third-party component
+  does not grant permission to use the Licensor's separate contributions.
+- Required third-party copyright notices, credits, and license texts
+  must be retained as required by their respective terms.
+
+Third-Party Material may be identified in accompanying notices, asset
+credits, dependency manifests, individual files, or other documentation.
+Such a list is informational and does not create rights over omitted
+material. This section does not declare that every third-party license
+is compatible with this License; applicable third-party requirements
+must also be satisfied for any combined distribution.
+
+9. DISCLAIMER OF WARRANTY
+
+To the maximum extent permitted by applicable law, the Licensed Material
+is provided on an “AS IS” and “AS AVAILABLE” basis, without warranties
+of any kind, whether express, implied, or statutory.
+
+The Licensor makes no guarantee regarding functionality, accuracy,
+security, availability, merchantability, fitness for a particular
+purpose, or non-infringement.
+
+Users are responsible for evaluating the Licensed Material and
+determining its suitability for their intended use.
+
+The Licensor is under no obligation to provide maintenance, updates,
+technical support, or future development.
+
+10. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the Licensor shall
+not be liable for losses, damages, claims, expenses, or liabilities
+arising from the use of, inability to use, distribution of, or reliance
+upon the Licensed Material.
+
+Nothing in this License excludes or limits liability where such
+exclusion or limitation is prohibited by applicable law.
+
+11. TERMINATION AND REINSTATEMENT
+
+The rights granted under this License terminate automatically upon a
+material violation of its terms.
+
+For a recipient's first material violation, the recipient's rights are
+automatically reinstated, without separate written approval, when both
+of the following have occurred: the violation has been fully corrected,
+and reasonable steps have been taken to remedy its consequences.
+
+Both actions must be completed either before the recipient receives
+written notice of the violation from the Licensor, or no later than
+30 calendar days after receipt of that notice. Reinstatement takes
+effect on the date both actions have been completed.
+
+Full correction includes ending any unauthorized commercial use and
+correcting any deficient attribution, notices, or other violated terms,
+as applicable. Reinstatement restores only the permissions actually
+granted by this License; it does not itself grant commercial permission
+or retroactively authorize a prohibited use.
+
+If the first violation is not corrected within that period, or if the
+recipient commits a subsequent material violation, reinstatement requires
+the Licensor's express written authorization.
+
+Termination and reinstatement do not eliminate liability arising from
+earlier violations or affect the valid rights of compliant recipients.
+
+12. SEVERABILITY AND APPLICABLE LAW
+
+If any provision of this License is held invalid or unenforceable under
+applicable law, the remaining provisions shall continue in effect to the
+extent permitted by law.
+
+Nothing in this License restricts rights, exceptions, or limitations
+granted by mandatory applicable law.
+
+13. LICENSE VERSION AND RESERVED RIGHTS
+
+This License applies to the specific version of the Licensed Material
+released under its terms.
+
+The Licensor may release future versions under different licensing
+terms. Such changes do not retroactively revoke rights validly granted
+under this version.
+
+Additional permissions and alternative commercial licenses may be granted
+separately in writing.
+
+The English text constitutes the authoritative version of this License,
+to the extent permitted by applicable law.
+
+-----------------------------------------------------------------------
+Mohammad Karimi License — MKL v1.1
+Copyright © 2026 Mohammad Hossein Karimi Aflak.
+Licensing contact: m.h.karimiaflak@gmail.com
+All rights reserved except as expressly granted.
